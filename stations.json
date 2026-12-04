@@ -205,13 +205,13 @@
         {
             "id": "bd38d74b74894351",
             "name": "Newburgh Weather",
-            "latitude": 41.503464273349,
-            "longitude": -74.019451212915,
+            "latitude": 41.502325273349,
+            "longitude": -74.020560219841,
             "url": null,
             "hardware": null,
             "manufacturer": null,
             "country_code": "US",
-            "updated_at": "2026-12-03T04:21:57+00:00",
+            "updated_at": "2026-12-04T04:21:37+00:00",
             "local_only": true
         },
         {
@@ -294,5 +294,5 @@
             "updated_at": "2026-10-07T05:31:05+00:00"
         }
     ],
-    "last_updated": "2026-12-03T04:40:03+00:00"
+    "last_updated": "2026-12-04T04:30:02+00:00"
 }
