@@ -1,28 +1,6 @@
 {
     "stations": [
         {
-            "id": "04d3a84df65b0b68",
-            "name": "Trompstraat",
-            "latitude": 52.354962555564,
-            "longitude": 6.58314421067,
-            "url": "https://weather.leunk.nl",
-            "hardware": "WS5500",
-            "manufacturer": "other",
-            "country_code": "NL",
-            "updated_at": "2026-10-06T18:08:01+00:00"
-        },
-        {
-            "id": "062d13a77b466f90",
-            "name": "WeatherNode",
-            "latitude": 41.148092418818,
-            "longitude": -87.886019717645,
-            "url": "https://weathernode.reclaimernetwork.com",
-            "hardware": "Tempest",
-            "manufacturer": "weatherflow",
-            "country_code": "US",
-            "updated_at": "2026-10-06T05:32:14+00:00"
-        },
-        {
             "id": "09b7c75375eeec61",
             "name": "Weerindedraai",
             "latitude": 52.668717248115,
@@ -169,18 +147,6 @@
             "updated_at": "2026-10-07T02:37:06+00:00"
         },
         {
-            "id": "748836868aed203f",
-            "name": "Oberdorf Wetter",
-            "latitude": 50.8325480433,
-            "longitude": 9.6810458282044,
-            "url": null,
-            "hardware": "EasyWeather-WIFI65CF",
-            "manufacturer": "fineoffset",
-            "country_code": "DE",
-            "updated_at": "2026-10-06T15:36:01+00:00",
-            "local_only": true
-        },
-        {
             "id": "bd38d74b74894351",
             "name": "Newburgh Weather",
             "latitude": 41.502325273349,
@@ -213,6 +179,18 @@
             "manufacturer": "other",
             "country_code": "IT",
             "updated_at": "2026-10-09T00:57:02+00:00"
+        },
+        {
+            "id": "c9e87a800e10621c",
+            "name": "WeatherNode",
+            "latitude": 42.332115944414,
+            "longitude": -83.044436901757,
+            "url": null,
+            "hardware": null,
+            "manufacturer": "ambient",
+            "country_code": "US",
+            "updated_at": "2026-12-05T20:33:20+00:00",
+            "local_only": true
         },
         {
             "id": "dc5025de8b60c0a5",
@@ -272,5 +250,5 @@
             "updated_at": "2026-10-07T05:31:05+00:00"
         }
     ],
-    "last_updated": "2026-12-05T04:40:02+00:00"
+    "last_updated": "2026-12-05T20:40:02+00:00"
 }
