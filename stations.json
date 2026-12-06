@@ -182,6 +182,18 @@
             "local_only": true
         },
         {
+            "id": "d95c9de38ad287e6",
+            "name": "WeatherNode",
+            "latitude": 35.055938055283,
+            "longitude": -97.490609514595,
+            "url": null,
+            "hardware": "WS-2902",
+            "manufacturer": "ambient",
+            "country_code": "US",
+            "updated_at": "2026-12-06T15:32:57+00:00",
+            "local_only": true
+        },
+        {
             "id": "dc5025de8b60c0a5",
             "name": "WeatherNode",
             "latitude": 35.506337785953,
@@ -226,18 +238,7 @@
             "country_code": "DE",
             "updated_at": "2026-10-31T09:03:22+00:00",
             "local_only": true
-        },
-        {
-            "id": "f1a99265f00cfa30",
-            "name": "WeatherNode Tulsa",
-            "latitude": 36.155235079606,
-            "longitude": -95.995115707749,
-            "url": "https://weather.donkiiskila.com",
-            "hardware": null,
-            "manufacturer": null,
-            "country_code": "US",
-            "updated_at": "2026-10-07T05:31:05+00:00"
         }
     ],
-    "last_updated": "2026-12-06T04:40:03+00:00"
+    "last_updated": "2026-12-06T15:40:02+00:00"
 }
