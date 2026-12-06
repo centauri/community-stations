@@ -184,13 +184,13 @@
         {
             "id": "d95c9de38ad287e6",
             "name": "WeatherNode",
-            "latitude": 35.055938055283,
-            "longitude": -97.490609514595,
+            "latitude": 35.058038055283,
+            "longitude": -97.485309537884,
             "url": null,
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-06T15:32:57+00:00",
+            "updated_at": "2026-12-06T16:08:05+00:00",
             "local_only": true
         },
         {
@@ -240,5 +240,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-06T15:40:02+00:00"
+    "last_updated": "2026-12-06T16:10:02+00:00"
 }
