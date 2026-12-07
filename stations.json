@@ -1,6 +1,17 @@
 {
     "stations": [
         {
+            "id": "04d3a84df65b0b68",
+            "name": "Trompstraat",
+            "latitude": 52.354962555564,
+            "longitude": 6.58314421067,
+            "url": "https://weather.leunk.nl",
+            "hardware": "WS5500",
+            "manufacturer": "other",
+            "country_code": "NL",
+            "updated_at": "2026-12-07T18:08:00+00:00"
+        },
+        {
             "id": "09b7c75375eeec61",
             "name": "Weerindedraai",
             "latitude": 52.668717248115,
@@ -31,7 +42,7 @@
             "hardware": "Ecowitt GW2000",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-11-10T18:40:56+01:00"
+            "updated_at": "2026-12-07T17:58:04+01:00"
         },
         {
             "id": "19d542828f3bec48",
@@ -285,5 +296,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-07T15:40:02+00:00"
+    "last_updated": "2026-12-07T18:10:02+00:00"
 }
