@@ -136,6 +136,17 @@
             "updated_at": "2026-10-15T03:09:03+02:00"
         },
         {
+            "id": "92fbced9dce11062",
+            "name": "Het lokale weer en verwachting in Uitgeest",
+            "latitude": 52.515379089872,
+            "longitude": 4.7092991931123,
+            "url": "https://meteouitgeest.nl",
+            "hardware": "WH4000SE",
+            "manufacturer": "fineoffset",
+            "country_code": "NL",
+            "updated_at": "2026-12-07T01:09:51+01:00"
+        },
+        {
             "id": "bd38d74b74894351",
             "name": "Newburgh Weather",
             "latitude": 41.503388273349,
@@ -217,17 +228,6 @@
             "updated_at": "2026-10-10T14:33:39+00:00"
         },
         {
-            "id": "e8d0532febe308aa",
-            "name": "SeventySix",
-            "latitude": 40.829768045551,
-            "longitude": -74.79373028955,
-            "url": "https://weathernode.dyshuk.com",
-            "hardware": "WS-5000",
-            "manufacturer": "ambient",
-            "country_code": "US",
-            "updated_at": "2026-10-07T19:37:29+00:00"
-        },
-        {
             "id": "eb02946ce8660b62",
             "name": "Alb-Wetter",
             "latitude": 48.291213300295,
@@ -240,5 +240,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-06T16:10:02+00:00"
+    "last_updated": "2026-12-07T00:10:03+00:00"
 }
