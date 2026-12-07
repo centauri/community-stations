@@ -250,6 +250,17 @@
             "updated_at": "2026-10-10T14:33:39+00:00"
         },
         {
+            "id": "e8d0532febe308aa",
+            "name": "SeventySix",
+            "latitude": 40.829768045551,
+            "longitude": -74.79373028955,
+            "url": "https://weathernode.dyshuk.com",
+            "hardware": "WS-5000",
+            "manufacturer": "ambient",
+            "country_code": "US",
+            "updated_at": "2026-12-07T14:20:14+00:00"
+        },
+        {
             "id": "eb02946ce8660b62",
             "name": "Alb-Wetter",
             "latitude": 48.291213300295,
@@ -262,5 +273,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-07T13:50:02+00:00"
+    "last_updated": "2026-12-07T14:30:02+00:00"
 }
