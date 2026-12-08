@@ -12,6 +12,17 @@
             "updated_at": "2026-12-07T18:08:00+00:00"
         },
         {
+            "id": "062d13a77b466f90",
+            "name": "WeatherNode",
+            "latitude": 41.148092418818,
+            "longitude": -87.886019717645,
+            "url": "https://weathernode.reclaimernetwork.com",
+            "hardware": "Tempest",
+            "manufacturer": "weatherflow",
+            "country_code": "US",
+            "updated_at": "2026-12-08T04:51:24+00:00"
+        },
+        {
             "id": "09b7c75375eeec61",
             "name": "Weerindedraai",
             "latitude": 52.668717248115,
@@ -296,5 +307,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-08T04:40:01+00:00"
+    "last_updated": "2026-12-08T05:00:02+00:00"
 }
