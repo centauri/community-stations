@@ -20,7 +20,7 @@
             "hardware": "Vantage Pro",
             "manufacturer": "davis",
             "country_code": "NL",
-            "updated_at": "2026-10-15T15:41:59+02:00"
+            "updated_at": "2026-12-07T19:29:01+01:00"
         },
         {
             "id": "108281d6652e0a47",
@@ -31,7 +31,7 @@
             "hardware": "WS90",
             "manufacturer": "other",
             "country_code": "RO",
-            "updated_at": "2026-11-13T17:56:29+00:00"
+            "updated_at": "2026-12-07T19:04:01+00:00"
         },
         {
             "id": "1125036881501574",
@@ -53,7 +53,7 @@
             "hardware": "FROGGIT HP1000SE PRO",
             "manufacturer": "fineoffset",
             "country_code": "SI",
-            "updated_at": "2026-12-07T01:08:02+00:00"
+            "updated_at": "2026-12-08T01:08:02+00:00"
         },
         {
             "id": "1d9d16235efa9840",
@@ -109,7 +109,7 @@
             "hardware": "WS90",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-11-14T12:18:11+00:00",
+            "updated_at": "2026-12-08T00:06:29+00:00",
             "local_only": true
         },
         {
@@ -132,7 +132,7 @@
             "hardware": "WS-2000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-11-22T01:57:00+00:00",
+            "updated_at": "2026-12-07T18:44:02+00:00",
             "local_only": true
         },
         {
@@ -155,7 +155,7 @@
             "hardware": "Temp & Humidity & Solar & Wind & Rain",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-07T02:37:03+00:00"
+            "updated_at": "2026-12-08T02:37:03+00:00"
         },
         {
             "id": "748836868aed203f",
@@ -189,18 +189,18 @@
             "hardware": "WS90",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-07T04:18:01+00:00"
+            "updated_at": "2026-12-08T04:18:09+00:00"
         },
         {
             "id": "bd38d74b74894351",
             "name": "Newburgh Weather",
-            "latitude": 41.502685273349,
-            "longitude": -74.019047217652,
+            "latitude": 41.503035273349,
+            "longitude": -74.019326215524,
             "url": null,
             "hardware": null,
             "manufacturer": null,
             "country_code": "US",
-            "updated_at": "2026-12-07T04:21:37+00:00",
+            "updated_at": "2026-12-08T04:21:30+00:00",
             "local_only": true
         },
         {
@@ -212,7 +212,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "US",
-            "updated_at": "2026-10-22T14:13:00-07:00"
+            "updated_at": "2026-12-07T15:55:06-08:00"
         },
         {
             "id": "c996141694a1c122",
@@ -223,7 +223,7 @@
             "hardware": "FROGGIT HP1000SE PRO",
             "manufacturer": "other",
             "country_code": "IT",
-            "updated_at": "2026-12-07T00:57:02+00:00"
+            "updated_at": "2026-12-08T00:57:02+00:00"
         },
         {
             "id": "c9e87a800e10621c",
@@ -246,7 +246,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-07T00:30:17+00:00",
+            "updated_at": "2026-12-08T00:30:17+00:00",
             "local_only": true
         },
         {
@@ -296,5 +296,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-07T18:10:02+00:00"
+    "last_updated": "2026-12-08T04:30:02+00:00"
 }
