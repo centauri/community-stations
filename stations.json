@@ -9,7 +9,7 @@
             "hardware": "WS5500",
             "manufacturer": "other",
             "country_code": "NL",
-            "updated_at": "2026-12-14T18:08:01+00:00"
+            "updated_at": "2026-12-15T18:08:01+00:00"
         },
         {
             "id": "062d13a77b466f90",
@@ -20,7 +20,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-14T04:51:30+00:00"
+            "updated_at": "2026-12-15T04:51:36+00:00"
         },
         {
             "id": "09b7c75375eeec61",
@@ -31,7 +31,7 @@
             "hardware": "Vantage Pro",
             "manufacturer": "davis",
             "country_code": "NL",
-            "updated_at": "2026-12-14T19:29:01+01:00"
+            "updated_at": "2026-12-15T19:29:01+01:00"
         },
         {
             "id": "108281d6652e0a47",
@@ -42,7 +42,7 @@
             "hardware": "WS90",
             "manufacturer": "other",
             "country_code": "RO",
-            "updated_at": "2026-12-14T19:04:02+00:00"
+            "updated_at": "2026-12-15T19:04:02+00:00"
         },
         {
             "id": "1125036881501574",
@@ -53,7 +53,7 @@
             "hardware": "Ecowitt GW2000",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-14T17:58:03+01:00"
+            "updated_at": "2026-12-15T17:58:04+01:00"
         },
         {
             "id": "19d542828f3bec48",
@@ -64,7 +64,7 @@
             "hardware": "FROGGIT HP1000SE PRO",
             "manufacturer": "fineoffset",
             "country_code": "SI",
-            "updated_at": "2026-12-15T01:08:02+00:00"
+            "updated_at": "2026-12-16T01:08:02+00:00"
         },
         {
             "id": "1d9d16235efa9840",
@@ -75,7 +75,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-14T08:21:00+00:00",
+            "updated_at": "2026-12-15T08:21:00+00:00",
             "local_only": true
         },
         {
@@ -87,7 +87,7 @@
             "hardware": "Vantage Pro2 Plus",
             "manufacturer": "davis",
             "country_code": "EE",
-            "updated_at": "2026-12-14T15:44:02+02:00"
+            "updated_at": "2026-12-15T15:44:01+02:00"
         },
         {
             "id": "3bf37e2f37b3cc11",
@@ -109,7 +109,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "SE",
-            "updated_at": "2026-12-14T06:14:01+00:00"
+            "updated_at": "2026-12-15T06:14:02+00:00"
         },
         {
             "id": "4d5b838e0393ab94",
@@ -132,7 +132,7 @@
             "hardware": null,
             "manufacturer": "fineoffset",
             "country_code": "US",
-            "updated_at": "2026-12-14T10:51:02+00:00"
+            "updated_at": "2026-12-15T10:51:02+00:00"
         },
         {
             "id": "619ff5136b71bcc9",
@@ -143,7 +143,7 @@
             "hardware": "WS-2000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-14T18:44:02+00:00",
+            "updated_at": "2026-12-15T18:44:02+00:00",
             "local_only": true
         },
         {
@@ -155,7 +155,7 @@
             "hardware": "Temp & Humidity & Solar & Wind & Rain",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-15T02:37:03+00:00"
+            "updated_at": "2026-12-16T02:37:02+00:00"
         },
         {
             "id": "748836868aed203f",
@@ -166,7 +166,7 @@
             "hardware": "EasyWeather-WIFI65CF",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-14T15:36:02+00:00",
+            "updated_at": "2026-12-15T15:36:02+00:00",
             "local_only": true
         },
         {
@@ -178,7 +178,7 @@
             "hardware": "WH4000SE",
             "manufacturer": "fineoffset",
             "country_code": "NL",
-            "updated_at": "2026-12-15T02:47:04+01:00"
+            "updated_at": "2026-12-16T02:47:04+01:00"
         },
         {
             "id": "9869de0766688604",
@@ -189,18 +189,18 @@
             "hardware": "WS90",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-15T04:18:01+00:00"
+            "updated_at": "2026-12-16T04:18:01+00:00"
         },
         {
             "id": "bd38d74b74894351",
             "name": "Newburgh Weather",
-            "latitude": 41.503509273349,
-            "longitude": -74.019787212641,
+            "latitude": 41.503028273349,
+            "longitude": -74.019246215566,
             "url": null,
             "hardware": null,
             "manufacturer": null,
             "country_code": "US",
-            "updated_at": "2026-12-15T04:21:24+00:00",
+            "updated_at": "2026-12-16T04:21:43+00:00",
             "local_only": true
         },
         {
@@ -212,7 +212,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "US",
-            "updated_at": "2026-12-14T15:55:07-08:00"
+            "updated_at": "2026-12-15T15:55:07-08:00"
         },
         {
             "id": "c996141694a1c122",
@@ -223,7 +223,7 @@
             "hardware": "FROGGIT HP1000SE PRO",
             "manufacturer": "other",
             "country_code": "IT",
-            "updated_at": "2026-12-15T00:57:03+00:00"
+            "updated_at": "2026-12-16T00:57:02+00:00"
         },
         {
             "id": "c9e87a800e10621c",
@@ -246,7 +246,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-15T00:30:17+00:00",
+            "updated_at": "2026-12-16T00:30:21+00:00",
             "local_only": true
         },
         {
@@ -270,7 +270,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-14T14:33:58+00:00"
+            "updated_at": "2026-12-15T14:33:42+00:00"
         },
         {
             "id": "e8d0532febe308aa",
@@ -281,7 +281,7 @@
             "hardware": "WS-5000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-14T14:20:56+00:00"
+            "updated_at": "2026-12-15T14:20:51+00:00"
         },
         {
             "id": "eb02946ce8660b62",
@@ -292,9 +292,9 @@
             "hardware": "GW1100",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-14T05:39:01+00:00",
+            "updated_at": "2026-12-15T05:39:01+00:00",
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-15T04:40:02+00:00"
+    "last_updated": "2026-12-16T04:30:03+00:00"
 }
