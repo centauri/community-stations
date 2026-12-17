@@ -92,13 +92,13 @@
         {
             "id": "3bf37e2f37b3cc11",
             "name": "Het lokale weer en verwachting in Roeselare",
-            "latitude": 50.949016005592,
-            "longitude": 3.1292442976749,
+            "latitude": 50.949662005592,
+            "longitude": 3.1290393087838,
             "url": "http://grass-sword.metalseed.net",
             "hardware": "Alecto",
             "manufacturer": "fineoffset",
             "country_code": "BE",
-            "updated_at": "2026-12-16T04:30:27+00:00"
+            "updated_at": "2026-12-17T04:30:36+00:00"
         },
         {
             "id": "4582053984bb53f0",
@@ -296,5 +296,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-17T04:30:03+00:00"
+    "last_updated": "2026-12-17T04:40:03+00:00"
 }
