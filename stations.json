@@ -20,7 +20,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-19T04:51:42+00:00"
+            "updated_at": "2026-12-20T04:51:41+00:00"
         },
         {
             "id": "09b7c75375eeec61",
@@ -53,7 +53,7 @@
             "hardware": "Ecowitt GW2000",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-19T17:58:04+01:00"
+            "updated_at": "2026-12-20T17:58:04+01:00"
         },
         {
             "id": "19d542828f3bec48",
@@ -75,7 +75,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-19T08:21:01+00:00",
+            "updated_at": "2026-12-20T08:21:00+00:00",
             "local_only": true
         },
         {
@@ -87,7 +87,18 @@
             "hardware": "Vantage Pro2 Plus",
             "manufacturer": "davis",
             "country_code": "EE",
-            "updated_at": "2026-12-19T15:44:01+02:00"
+            "updated_at": "2026-12-20T15:44:02+02:00"
+        },
+        {
+            "id": "1ed65f5c9eaa440d",
+            "name": "Grubbenvorst",
+            "latitude": 51.418888336491,
+            "longitude": 6.1411226937544,
+            "url": "https://www.utweer.nl",
+            "hardware": null,
+            "manufacturer": "other",
+            "country_code": "NL",
+            "updated_at": "2026-12-20T17:32:28+00:00"
         },
         {
             "id": "3bf37e2f37b3cc11",
@@ -109,7 +120,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "SE",
-            "updated_at": "2026-12-19T06:14:01+00:00"
+            "updated_at": "2026-12-20T06:14:01+00:00"
         },
         {
             "id": "4d5b838e0393ab94",
@@ -132,7 +143,7 @@
             "hardware": null,
             "manufacturer": "fineoffset",
             "country_code": "US",
-            "updated_at": "2026-12-19T10:51:03+00:00"
+            "updated_at": "2026-12-20T10:51:02+00:00"
         },
         {
             "id": "619ff5136b71bcc9",
@@ -166,7 +177,7 @@
             "hardware": "EasyWeather-WIFI65CF",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-19T15:36:02+00:00",
+            "updated_at": "2026-12-20T15:36:02+00:00",
             "local_only": true
         },
         {
@@ -270,7 +281,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-19T14:33:43+00:00"
+            "updated_at": "2026-12-20T14:33:46+00:00"
         },
         {
             "id": "e8d0532febe308aa",
@@ -281,7 +292,7 @@
             "hardware": "WS-5000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-19T14:20:57+00:00"
+            "updated_at": "2026-12-20T14:20:48+00:00"
         },
         {
             "id": "eb02946ce8660b62",
@@ -292,9 +303,9 @@
             "hardware": "GW1100",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-19T05:39:01+00:00",
+            "updated_at": "2026-12-20T05:39:01+00:00",
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-20T04:40:03+00:00"
+    "last_updated": "2026-12-20T17:40:03+00:00"
 }
