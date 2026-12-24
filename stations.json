@@ -20,7 +20,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-23T04:51:23+00:00"
+            "updated_at": "2026-12-24T04:51:27+00:00"
         },
         {
             "id": "09b7c75375eeec61",
@@ -75,7 +75,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-23T08:21:00+00:00",
+            "updated_at": "2026-12-24T08:21:00+00:00",
             "local_only": true
         },
         {
@@ -91,14 +91,14 @@
         },
         {
             "id": "1ed65f5c9eaa440d",
-            "name": "Grubbenvorst",
+            "name": "Ut weer",
             "latitude": 51.418888336491,
             "longitude": 6.1411226937544,
             "url": "https://www.utweer.nl",
             "hardware": null,
             "manufacturer": "other",
             "country_code": "NL",
-            "updated_at": "2026-12-23T06:00:58+00:00"
+            "updated_at": "2026-12-24T10:05:51+00:00"
         },
         {
             "id": "3bf37e2f37b3cc11",
@@ -120,7 +120,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "SE",
-            "updated_at": "2026-12-23T06:14:01+00:00"
+            "updated_at": "2026-12-24T06:14:01+00:00"
         },
         {
             "id": "4d5b838e0393ab94",
@@ -303,9 +303,9 @@
             "hardware": "GW1100",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-23T05:39:01+00:00",
+            "updated_at": "2026-12-24T05:39:01+00:00",
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-24T04:40:01+00:00"
+    "last_updated": "2026-12-24T10:10:02+00:00"
 }
