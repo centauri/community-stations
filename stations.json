@@ -9,7 +9,7 @@
             "hardware": "WS5500",
             "manufacturer": "other",
             "country_code": "NL",
-            "updated_at": "2026-12-23T18:08:01+00:00"
+            "updated_at": "2026-12-24T18:08:01+00:00"
         },
         {
             "id": "062d13a77b466f90",
@@ -31,7 +31,7 @@
             "hardware": "Vantage Pro",
             "manufacturer": "davis",
             "country_code": "NL",
-            "updated_at": "2026-12-23T19:29:01+01:00"
+            "updated_at": "2026-12-24T19:29:01+01:00"
         },
         {
             "id": "108281d6652e0a47",
@@ -42,7 +42,7 @@
             "hardware": "WS90",
             "manufacturer": "other",
             "country_code": "RO",
-            "updated_at": "2026-12-23T19:04:01+00:00"
+            "updated_at": "2026-12-24T19:04:01+00:00"
         },
         {
             "id": "1125036881501574",
@@ -53,7 +53,7 @@
             "hardware": "Ecowitt GW2000",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-23T17:58:04+01:00"
+            "updated_at": "2026-12-24T17:58:04+01:00"
         },
         {
             "id": "19d542828f3bec48",
@@ -87,7 +87,7 @@
             "hardware": "Vantage Pro2 Plus",
             "manufacturer": "davis",
             "country_code": "EE",
-            "updated_at": "2026-12-23T15:44:02+02:00"
+            "updated_at": "2026-12-24T15:44:01+02:00"
         },
         {
             "id": "1ed65f5c9eaa440d",
@@ -143,7 +143,7 @@
             "hardware": null,
             "manufacturer": "fineoffset",
             "country_code": "US",
-            "updated_at": "2026-12-23T10:51:03+00:00"
+            "updated_at": "2026-12-24T10:51:02+00:00"
         },
         {
             "id": "619ff5136b71bcc9",
@@ -154,7 +154,7 @@
             "hardware": "WS-2000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-23T18:44:02+00:00",
+            "updated_at": "2026-12-24T18:44:02+00:00",
             "local_only": true
         },
         {
@@ -177,7 +177,7 @@
             "hardware": "EasyWeather-WIFI65CF",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-23T15:36:02+00:00",
+            "updated_at": "2026-12-24T15:36:03+00:00",
             "local_only": true
         },
         {
@@ -249,6 +249,17 @@
             "local_only": true
         },
         {
+            "id": "ca0d921662d6b299",
+            "name": "Gl. Skovb\u00f8l Weather",
+            "latitude": 55.000530511907,
+            "longitude": 9.5418498032641,
+            "url": "https://weather.cloudspot.dk",
+            "hardware": "Vantage Pro 2 Solar",
+            "manufacturer": "davis",
+            "country_code": "DK",
+            "updated_at": "2026-12-24T22:12:12+00:00"
+        },
+        {
             "id": "d95c9de38ad287e6",
             "name": "WeatherNode",
             "latitude": 35.058038055283,
@@ -281,7 +292,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-23T14:33:31+00:00"
+            "updated_at": "2026-12-24T14:33:47+00:00"
         },
         {
             "id": "e8d0532febe308aa",
@@ -292,7 +303,7 @@
             "hardware": "WS-5000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-23T14:20:54+00:00"
+            "updated_at": "2026-12-24T14:21:01+00:00"
         },
         {
             "id": "eb02946ce8660b62",
@@ -307,5 +318,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-24T10:10:02+00:00"
+    "last_updated": "2026-12-24T22:20:02+00:00"
 }
