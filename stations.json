@@ -20,7 +20,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-24T04:51:27+00:00"
+            "updated_at": "2026-12-25T04:51:39+00:00"
         },
         {
             "id": "09b7c75375eeec61",
@@ -75,7 +75,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-24T08:21:00+00:00",
+            "updated_at": "2026-12-25T08:21:00+00:00",
             "local_only": true
         },
         {
@@ -98,7 +98,7 @@
             "hardware": null,
             "manufacturer": "other",
             "country_code": "NL",
-            "updated_at": "2026-12-24T10:05:51+00:00"
+            "updated_at": "2026-12-25T06:00:52+00:00"
         },
         {
             "id": "3bf37e2f37b3cc11",
@@ -120,7 +120,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "SE",
-            "updated_at": "2026-12-24T06:14:01+00:00"
+            "updated_at": "2026-12-25T06:14:01+00:00"
         },
         {
             "id": "4d5b838e0393ab94",
@@ -250,14 +250,14 @@
         },
         {
             "id": "ca0d921662d6b299",
-            "name": "Gl. Skovb\u00f8l Weather",
+            "name": "Velk\u00e6r Weather",
             "latitude": 55.000530511907,
             "longitude": 9.5418498032641,
             "url": "https://weather.cloudspot.dk",
             "hardware": "Vantage Pro 2 Solar",
             "manufacturer": "davis",
             "country_code": "DK",
-            "updated_at": "2026-12-24T22:12:12+00:00"
+            "updated_at": "2026-12-25T09:46:56+00:00"
         },
         {
             "id": "d95c9de38ad287e6",
@@ -314,9 +314,9 @@
             "hardware": "GW1100",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-24T05:39:01+00:00",
+            "updated_at": "2026-12-25T05:39:01+00:00",
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-25T04:40:02+00:00"
+    "last_updated": "2026-12-25T09:50:02+00:00"
 }
