@@ -9,7 +9,7 @@
             "hardware": "WS5500",
             "manufacturer": "other",
             "country_code": "NL",
-            "updated_at": "2026-12-24T18:08:01+00:00"
+            "updated_at": "2026-12-25T18:08:00+00:00"
         },
         {
             "id": "062d13a77b466f90",
@@ -31,7 +31,7 @@
             "hardware": "Vantage Pro",
             "manufacturer": "davis",
             "country_code": "NL",
-            "updated_at": "2026-12-24T19:29:01+01:00"
+            "updated_at": "2026-12-25T19:29:01+01:00"
         },
         {
             "id": "108281d6652e0a47",
@@ -42,7 +42,7 @@
             "hardware": "WS90",
             "manufacturer": "other",
             "country_code": "RO",
-            "updated_at": "2026-12-24T19:04:01+00:00"
+            "updated_at": "2026-12-25T19:04:01+00:00"
         },
         {
             "id": "1125036881501574",
@@ -53,7 +53,7 @@
             "hardware": "Ecowitt GW2000",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-24T17:58:04+01:00"
+            "updated_at": "2026-12-25T17:58:04+01:00"
         },
         {
             "id": "19d542828f3bec48",
@@ -64,7 +64,7 @@
             "hardware": "FROGGIT HP1000SE PRO",
             "manufacturer": "fineoffset",
             "country_code": "SI",
-            "updated_at": "2026-12-25T01:08:03+00:00"
+            "updated_at": "2026-12-26T01:08:01+00:00"
         },
         {
             "id": "1d9d16235efa9840",
@@ -87,7 +87,7 @@
             "hardware": "Vantage Pro2 Plus",
             "manufacturer": "davis",
             "country_code": "EE",
-            "updated_at": "2026-12-24T15:44:01+02:00"
+            "updated_at": "2026-12-25T15:44:02+02:00"
         },
         {
             "id": "1ed65f5c9eaa440d",
@@ -143,7 +143,7 @@
             "hardware": null,
             "manufacturer": "fineoffset",
             "country_code": "US",
-            "updated_at": "2026-12-24T10:51:02+00:00"
+            "updated_at": "2026-12-25T10:51:03+00:00"
         },
         {
             "id": "619ff5136b71bcc9",
@@ -154,7 +154,7 @@
             "hardware": "WS-2000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-24T18:44:02+00:00",
+            "updated_at": "2026-12-25T18:44:02+00:00",
             "local_only": true
         },
         {
@@ -166,7 +166,7 @@
             "hardware": "Temp & Humidity & Solar & Wind & Rain",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-25T02:37:02+00:00"
+            "updated_at": "2026-12-26T02:37:03+00:00"
         },
         {
             "id": "748836868aed203f",
@@ -177,7 +177,7 @@
             "hardware": "EasyWeather-WIFI65CF",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-24T15:36:03+00:00",
+            "updated_at": "2026-12-25T15:36:03+00:00",
             "local_only": true
         },
         {
@@ -189,7 +189,7 @@
             "hardware": "WH4000SE",
             "manufacturer": "fineoffset",
             "country_code": "NL",
-            "updated_at": "2026-12-25T02:47:04+01:00"
+            "updated_at": "2026-12-26T02:47:06+01:00"
         },
         {
             "id": "9869de0766688604",
@@ -200,18 +200,18 @@
             "hardware": "WS90",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-25T04:18:02+00:00"
+            "updated_at": "2026-12-26T04:18:01+00:00"
         },
         {
             "id": "bd38d74b74894351",
             "name": "Newburgh Weather",
-            "latitude": 41.502626273349,
-            "longitude": -74.019986218011,
+            "latitude": 41.503459273349,
+            "longitude": -74.019770212945,
             "url": null,
             "hardware": null,
             "manufacturer": null,
             "country_code": "US",
-            "updated_at": "2026-12-25T04:21:09+00:00",
+            "updated_at": "2026-12-26T04:21:30+00:00",
             "local_only": true
         },
         {
@@ -223,7 +223,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "US",
-            "updated_at": "2026-12-24T15:55:09-08:00"
+            "updated_at": "2026-12-25T15:55:07-08:00"
         },
         {
             "id": "c996141694a1c122",
@@ -234,7 +234,7 @@
             "hardware": "FROGGIT HP1000SE PRO",
             "manufacturer": "other",
             "country_code": "IT",
-            "updated_at": "2026-12-25T00:57:02+00:00"
+            "updated_at": "2026-12-26T00:57:03+00:00"
         },
         {
             "id": "c9e87a800e10621c",
@@ -257,7 +257,7 @@
             "hardware": "Vantage Pro 2 Solar",
             "manufacturer": "davis",
             "country_code": "DK",
-            "updated_at": "2026-12-25T09:46:56+00:00"
+            "updated_at": "2026-12-25T16:54:02+01:00"
         },
         {
             "id": "d95c9de38ad287e6",
@@ -268,7 +268,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-25T00:30:18+00:00",
+            "updated_at": "2026-12-26T00:30:15+00:00",
             "local_only": true
         },
         {
@@ -292,7 +292,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-24T14:33:47+00:00"
+            "updated_at": "2026-12-25T14:33:46+00:00"
         },
         {
             "id": "e8d0532febe308aa",
@@ -303,7 +303,7 @@
             "hardware": "WS-5000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-24T14:21:01+00:00"
+            "updated_at": "2026-12-25T14:20:26+00:00"
         },
         {
             "id": "eb02946ce8660b62",
@@ -318,5 +318,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-25T09:50:02+00:00"
+    "last_updated": "2026-12-26T04:30:01+00:00"
 }
