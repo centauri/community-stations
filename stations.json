@@ -101,6 +101,18 @@
             "updated_at": "2026-12-27T06:01:11+00:00"
         },
         {
+            "id": "37d007a56d816107",
+            "name": "KNVFALLO58",
+            "latitude": 39.511261415099,
+            "longitude": -118.83741481643,
+            "url": null,
+            "hardware": "RASPB PI 4 / WEEWX 4.8.0",
+            "manufacturer": "other",
+            "country_code": "US",
+            "updated_at": "2026-12-27T16:45:04-08:00",
+            "local_only": true
+        },
+        {
             "id": "3bf37e2f37b3cc11",
             "name": "Het lokale weer en verwachting in Roeselare",
             "latitude": 50.949628005592,
@@ -223,7 +235,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "US",
-            "updated_at": "2026-12-26T15:55:09-08:00"
+            "updated_at": "2026-12-27T15:55:07-08:00"
         },
         {
             "id": "c996141694a1c122",
@@ -268,7 +280,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-27T00:30:18+00:00",
+            "updated_at": "2026-12-28T00:30:16+00:00",
             "local_only": true
         },
         {
@@ -306,5 +318,5 @@
             "local_only": true
         }
     ],
-    "last_updated": "2026-12-27T21:00:02+00:00"
+    "last_updated": "2026-12-28T00:50:02+00:00"
 }
