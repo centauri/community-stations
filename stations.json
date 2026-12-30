@@ -20,7 +20,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-29T04:51:49+00:00"
+            "updated_at": "2026-12-30T04:51:51+00:00"
         },
         {
             "id": "09b7c75375eeec61",
@@ -75,7 +75,7 @@
             "hardware": "WS-2902",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-29T08:21:00+00:00",
+            "updated_at": "2026-12-30T08:21:00+00:00",
             "local_only": true
         },
         {
@@ -87,7 +87,7 @@
             "hardware": "Vantage Pro2 Plus",
             "manufacturer": "davis",
             "country_code": "EE",
-            "updated_at": "2026-12-29T15:44:02+02:00"
+            "updated_at": "2026-12-30T15:44:02+02:00"
         },
         {
             "id": "1ed65f5c9eaa440d",
@@ -98,7 +98,7 @@
             "hardware": null,
             "manufacturer": "other",
             "country_code": "NL",
-            "updated_at": "2026-12-29T06:00:50+00:00"
+            "updated_at": "2026-12-30T06:00:47+00:00"
         },
         {
             "id": "3bf37e2f37b3cc11",
@@ -120,7 +120,7 @@
             "hardware": null,
             "manufacturer": "netatmo",
             "country_code": "SE",
-            "updated_at": "2026-12-29T06:14:01+00:00"
+            "updated_at": "2026-12-30T06:14:01+00:00"
         },
         {
             "id": "4d5b838e0393ab94",
@@ -143,7 +143,7 @@
             "hardware": null,
             "manufacturer": "fineoffset",
             "country_code": "US",
-            "updated_at": "2026-12-29T10:51:03+00:00"
+            "updated_at": "2026-12-30T10:51:03+00:00"
         },
         {
             "id": "619ff5136b71bcc9",
@@ -177,7 +177,7 @@
             "hardware": "EasyWeather-WIFI65CF",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-29T15:36:03+00:00",
+            "updated_at": "2026-12-30T15:36:08+00:00",
             "local_only": true
         },
         {
@@ -272,6 +272,18 @@
             "local_only": true
         },
         {
+            "id": "dc5025de8b60c0a5",
+            "name": "WeatherNode",
+            "latitude": 35.506337785953,
+            "longitude": -97.484492362573,
+            "url": null,
+            "hardware": null,
+            "manufacturer": null,
+            "country_code": "US",
+            "updated_at": "2026-12-30T15:32:19+00:00",
+            "local_only": true
+        },
+        {
             "id": "dfaf6cee44151c19",
             "name": "Upstate Weather",
             "latitude": 34.89445574276,
@@ -280,7 +292,7 @@
             "hardware": "Tempest",
             "manufacturer": "weatherflow",
             "country_code": "US",
-            "updated_at": "2026-12-29T14:33:32+00:00"
+            "updated_at": "2026-12-30T14:33:43+00:00"
         },
         {
             "id": "e8d0532febe308aa",
@@ -291,7 +303,7 @@
             "hardware": "WS-5000",
             "manufacturer": "ambient",
             "country_code": "US",
-            "updated_at": "2026-12-29T14:20:22+00:00"
+            "updated_at": "2026-12-30T14:20:07+00:00"
         },
         {
             "id": "eb02946ce8660b62",
@@ -302,7 +314,7 @@
             "hardware": "GW1100",
             "manufacturer": "fineoffset",
             "country_code": "DE",
-            "updated_at": "2026-12-29T05:39:01+00:00",
+            "updated_at": "2026-12-30T05:39:01+00:00",
             "local_only": true
         },
         {
@@ -317,5 +329,5 @@
             "updated_at": "2026-12-29T20:59:03+00:00"
         }
     ],
-    "last_updated": "2026-12-30T04:40:03+00:00"
+    "last_updated": "2026-12-30T15:40:03+00:00"
 }
